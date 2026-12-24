@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact &amp; Pre-Orders | North Star Bakery</title>
   <link rel="stylesheet" href="styles.css">
-</head>
+  </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
@@ -76,6 +76,23 @@
 
           <button class="btn" type="submit">Submit Request</button>
         </form>
+        <form id="contact-form" novalidate>
+  <label for="contact-name">Name</label>
+  <input id="contact-name" type="text" placeholder="Your name">
+  <span id="name-error" class="error-message"></span>
+
+  <label for="contact-email">Email</label>
+  <input id="contact-email" type="email" placeholder="you@example.com">
+  <span id="email-error" class="error-message"></span>
+
+  <label for="contact-message">Message</label>
+  <textarea id="contact-message" rows="4" placeholder="Tell us about your order..."></textarea>
+  <span id="message-error" class="error-message"></span>
+
+  <button type="submit">Send Inquiry</button>
+  <p id="form-status"></p>
+</form>
+
       </section>
 
       <aside class="contact-info card" aria-labelledby="visit-heading">
@@ -110,5 +127,6 @@
       </div>
     </div>
   </footer>
+<script src="script.js"></script>
 </body>
 </html>

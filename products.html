@@ -30,6 +30,18 @@
     <section aria-labelledby="menu-heading">
       <h1 id="menu-heading">Our Daily Menu</h1>
       <p>All items are baked fresh every morning. Availability may vary late in the afternoon&mdash;call or submit a pre-order on our <a href="contact.html">Contact page</a> to reserve favorites.</p>
+<section id="menu-filter-section">
+  <h2>Filter Our Menu</h2>
+  <div class="filter-controls">
+    <button type="button" class="filter-btn" data-category="all">All</button>
+    <button type="button" class="filter-btn" data-category="breads">Breads</button>
+    <button type="button" class="filter-btn" data-category="pastries">Pastries</button>
+    <button type="button" class="filter-btn" data-category="cakes">Cakes</button>
+  </div>
+  <p id="favorites-summary"></p>
+  <div id="menu-list"></div>
+</section>
+
 
       <div class="card-grid">
         <article class="card">
@@ -126,5 +138,6 @@
       </div>
     </div>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>
